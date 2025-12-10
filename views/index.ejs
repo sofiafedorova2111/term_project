@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title><%= title %></title>
+    <link rel="stylesheet" href="/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Text:ital@0;1&family=Oi&display=swap" rel="stylesheet">
+  </head>
+  <body>
+   
+    <header class="page-header">
+      <h1 class="site-title">
+        <img src="/logo.png" class="logo-heading">
+        <%= article %>
+      </h1>
+    </header>
+
+   
+    <%- include('partials/header') %>
+
+
+    <section class="content">
+      <div class="hometext">
+        <h1 class="title">
+          Stay <span class="highlight">Organized</span>, Stay Focused
+        </h1>
+        <p class="slogan">Your personal task manager for clarity and calm.</p>
+      </div>
+
+      <div class="image">
+        <img src="/homepage.jpg" class="home-image">
+      </div>
+    </section>
+
+    <footer>© Sofia Fedorova</footer>
+  </body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title><%= title %></title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <%- include('partials/header') %>
+
+  <h1>Edit My Tasks</h1>
+  <p>On the Edit My Tasks page you can modify your tasks or mark them completed.</p>
+
+  <section class="taskform">
+    <form action="/todo/edit" method="post">
+      <label for="todoId">Choose a task:</label>
+      <select name="todoId" id="todoId" required>
+        <% todos.forEach(todo => { %>
+          <option value="<%= todo._id %>"><%= todo.title %> — Priority: <%= todo.priority %></option>
+        <% }) %>
+      </select>
+
+      <label for="title">Title:</label>
+      <input id="title" name="title" required />
+
+      <label for="description">Description:</label>
+      <textarea id="description" name="description"></textarea>
+
+      <label for="dueDate">Due Date:</label>
+      <input id="dueDate" name="dueDate" type="date" />
+
+      <label for="priority">Priority (1–5):</label>
+      <input id="priority" name="priority" type="number" min="1" max="5" />
+
+      <label>
+        Completed:
+        <input type="checkbox" name="completed" />
+      </label>
+
+      <button type="submit" class="btn">Save Update</button>
+    </form>
+  </section>
+
+  <footer>© Sofia Fedorova</footer>
+</body>
+</html>

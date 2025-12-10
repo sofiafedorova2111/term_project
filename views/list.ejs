@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title><%= title %></title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <%- include('partials/header') %>
+
+  <h1><%= title %></h1>
+
+  <% if (todos && todos.length > 0) { %>
+    <% todos.forEach(todo => { %>
+      <div class="taskcard">
+        <h3><%= todo.title %></h3>
+        <p>Description: <%= todo.description %></p>
+        <p>Due: <%= todo.dueDate ? todo.dueDate.toDateString() : "No date" %></p>
+        <p>Priority: <%= todo.priority %></p>
+
+        
+        <form action="/todo/toggle" method="post" class="inline-form">
+          <input type="hidden" name="todoId" value="<%= todo._id %>">
+          <label>
+            <input type="checkbox" name="completed"
+                   onchange="this.form.submit()"
+                   <%= todo.completed ? "checked" : "" %>>
+            Completed
+          </label>
+        </form>
+      </div>
+    <% }) %>
+  <% } else { %>
+    <p>No tasks found.</p>
+  <% } %>
+
+  <footer>© Sofia Fedorova</footer>
+</body>
+</html>

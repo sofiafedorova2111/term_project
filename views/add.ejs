@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title><%= title %></title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <%- include('partials/header') %>
+
+  <h1><%= title %></h1>
+  <p>Create a new to‑do task here.</p>
+
+  <section class="taskform">
+    <form action="/todo/add" method="post">
+      <label for="title">Title</label>
+      <input id="title" name="title" required placeholder="Title" />
+
+      <label for="description">Description</label>
+      <textarea id="description" name="description" placeholder="Description"></textarea>
+
+      <label for="dueDate">Due Date</label>
+      <input id="dueDate" name="dueDate" type="date" />
+
+      <label for="priority">Priority (1–5)</label>
+      <input id="priority" name="priority" type="number" min="1" max="5" value="3" />
+
+      <button type="submit" class="btn">Save Task</button>
+    </form>
+  </section>
+
+  <footer>© Sofia Fedorova</footer>
+</body>
+</html>

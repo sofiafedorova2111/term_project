@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title><%= title %></title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <%- include('partials/header') %>
+
+  <h1><%= title %></h1>
+  <p>Select a task from the list below to remove it.</p>
+
+  <section class="taskform">
+    <form action="/todo/delete" method="post">
+      <label for="todoId">Choose a task:</label>
+      <select name="todoId" id="todoId" required>
+        <% if (todos && todos.length > 0) { %>
+          <% todos.forEach(todo => { %>
+            <option value="<%= todo._id %>">
+              <%= todo.title %> — Priority: <%= todo.priority %>
+            </option>
+          <% }) %>
+        <% } else { %>
+          <option disabled>No tasks available</option>
+        <% } %>
+      </select>
+
+      <button type="submit" class="btn">Delete Task</button>
+    </form>
+  </section>
+
+  <footer>© Sofia Fedorova</footer>
+</body>
+</html>
