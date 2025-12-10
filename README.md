@@ -15,6 +15,12 @@
 Filter by numerical urgency selection.
 - express.Router() enabled.
 
+Tasks:
+- npm install for node_modules
+- Open on http://localhost:3000/todo
+node server.js to start the server
+
+
 *Screenshots*
 
 Home screenshot:
@@ -22,19 +28,19 @@ Home screenshot:
 
 
 View Tasks Screenshot:
-![Homepage Screenshot](screenshots/viewtasks.png)
+![Viewtasks Screenshot](screenshots/viewtasks.png)
 
 Add tasks Screenshot:
-![Homepage Screenshot](screenshots/add.png)
+![Add Screenshot](screenshots/add.png)
 
 Delete Task Screenshot:
-![Homepage Screenshot](screenshots/delete.png)
+![Delete Screenshot](screenshots/delete.png)
 
 Edit Task Screenshot:
-![Homepage Screenshot](screenshots/edit.png)
+![Edit Screenshots](screenshots/edit.png)
 
 Server running:
-![Homepage Screenshot](screenshots/terminal.png)
+![Terminal Screenshot](screenshots/terminal.png)
 
 
   

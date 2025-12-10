@@ -1,13 +1,13 @@
 
 node_modules/
 
-# Log files
+
 logs/
 *.log
 
-# Screenshots (ignore all PNGs in screenshots folder)
+
 screenshots/*.png
 
-# Environment variables
+
 .env
 
